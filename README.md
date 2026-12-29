@@ -1,10 +1,10 @@
 # lord-research-ml
 
-Twenty-eight agent skills for a modelling or data-heavy paper, on top of the 128-skill research pipeline: training and tuning, classical modelling, time series, graphs, data at scale, and the figures that carry the result.
+Twenty-eight agent skills for a modelling or data-heavy paper, on top of the shared research pipeline: training and tuning, classical modelling, time series, graphs, data at scale, and the figures that carry the result.
 
 It is for a project whose experiment is a model or a dataset: an ML paper, a benchmark, a forecasting study, a data-heavy thesis, a replication of someone else's result. The field layer here is the second deepest of the eleven, so the useful question is which skills the project uses, not how many exist.
 
-The twenty-eight field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The 128 lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The twenty-eight field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 
