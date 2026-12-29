@@ -1,10 +1,10 @@
 # lord-research-ml
 
-The full research lifecycle plus the machine-learning, AI and data-science skills a modelling project actually runs on. Everything is here: the entry interview, the checkers, the nine-seat review panel, and 28 skills for training, tuning, explaining, forecasting and plotting.
+Twenty-eight agent skills for a modelling or data-heavy paper, on top of the 128-skill research pipeline: training and tuning, classical modelling, time series, graphs, data at scale, and the figures that carry the result.
 
-For a project whose experiment is a model or a dataset: an ML paper, a benchmark, a forecasting study, a data-heavy thesis, a replication of someone else's result.
+It is for a project whose experiment is a model or a dataset: an ML paper, a benchmark, a forecasting study, a data-heavy thesis, a replication of someone else's result. The field layer here is the second deepest of the eleven, so the useful question is which skills the project uses, not how many exist.
 
-This repository is self-contained: 28 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The twenty-eight field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The 128 lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 
@@ -37,30 +37,30 @@ Then follow the route it prints. If you already have a research question, ideati
 | `arbor` | Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesis and benchmark optimization. |
 | `dask` | Scales pandas, NumPy, and custom Python research workflows beyond memory or across clusters with Dask. |
 | `get-available-resources` | Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload. |
+| `hugging-science` | Discovers and evaluates scientific datasets, models, methodology posts, and Spaces through the Hugging Science catalog. |
 | `hypogenic` | Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted hypothesis generation from labeled text datasets. |
+| `matplotlib` | Creates and customizes scientific plots with Matplotlib. |
 | `modal` | Modal is a serverless cloud platform for running Python on demand, including on-demand GPUs. |
 | `networkx` | Creates, analyzes, and visualizes complex networks and graphs in Python with NetworkX. |
 | `optimize-for-gpu` | GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct and faster. |
 | `polars` | High-performance DataFrame library for Python ETL, analytics, and pandas migration. |
 | `pufferlib` | Version-aware guidance for PufferLib reinforcement-learning environments, vectorization, policies, PuffeRL training, evaluation, and safe checkpoint review. |
-| `pymc` | Builds and checks Bayesian models with PyMC, including hierarchical models, NUTS MCMC, variational inference, mutable-data predictions, posterior predictive checks, diagnostics, and PSIS-LOO model... |
-| `pymoo` | Solves and validates single-, multi-, and many-objective optimization with pymoo, including NSGA-II, NSGA-III, MOEA/D, constraints, Pareto approximations, reference directions, and ZDT/DTLZ... |
+| `pymc` | Builds and checks Bayesian models with PyMC, including hierarchical models, NUTS MCMC, variational inference, mutable-data predictions, posterior predictive checks, diagnostics, and PSIS-LOO model comparison. |
+| `pymoo` | Solves single- and multi-objective optimisation problems with pymoo, including constrained problems and Pareto-front analysis. |
 | `scikit-learn` | Supports machine learning in Python with scikit-learn. |
-| `scikit-survival` | Builds, evaluates, and audits right-censored or competing-risk survival workflows with scikit-survival, including leakage-safe preprocessing, model selection, probability prediction, and... |
+| `scikit-survival` | Builds, evaluates, and audits right-censored or competing-risk survival workflows with scikit-survival, including leakage-safe preprocessing, model selection, probability prediction, and censoring-aware metrics. |
+| `seaborn` | Creates Seaborn statistical visualizations with pandas integration for distributions, relationships, categorical comparisons, regression displays, pair plots, and heatmaps. |
 | `shap` | Explain and audit machine-learning predictions with SHAP. |
-| `stable-baselines3` | Trains and evaluates single-agent reinforcement learning with Stable Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymnasium custom environments, vectorized rollouts, callbacks, and checkpoint... |
+| `stable-baselines3` | Trains and evaluates single-agent reinforcement learning with Stable Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymnasium custom environments, vectorized rollouts, callbacks, and checkpoint normalization. |
+| `statistical-power` | Calculates sample sizes and statistical power for study planning. |
 | `statsmodels` | Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX. |
 | `timesfm-forecasting` | Performs zero-shot time-series forecasting with Google's TimesFM, including regular-grid CSV preparation, quantile forecasts, XReg covariates, and held-out evaluation. |
 | `torch-geometric` | Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graphs, neighbor sampling, and custom datasets. |
 | `transformers` | Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tuning on NLP, vision, audio, and multimodal tasks. |
 | `umap-learn` | Applies UMAP-learn to nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, AlignedUMAP, and Parametric UMAP workflows. |
+| `uncertainty-and-units` | Tracks physical units and propagates measurement uncertainty in scientific calculations using pint and uncertainties. |
 | `vaex` | Processes large tabular scientific datasets with Vaex expressions, filtered views, streamed statistics, binned visualizations, and file conversion. |
 | `zarr-python` | Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. |
-| `uncertainty-and-units` | Tracks physical units and propagates measurement uncertainty in scientific calculations using pint and uncertainties. |
-| `statistical-power` | Calculates sample sizes and statistical power for study planning. |
-| `matplotlib` | Creates and customizes scientific plots with Matplotlib. |
-| `seaborn` | Creates Seaborn statistical visualizations with pandas integration for distributions, relationships, categorical comparisons, regression displays, pair plots, and heatmaps. |
-| `hugging-science` | Discovers and evaluates scientific datasets, models, methodology posts, and Spaces through the Hugging Science catalog. |
 
 ## What this repository does not cover
 
@@ -71,8 +71,8 @@ Then follow the route it prints. If you already have a research question, ideati
 
 It also does not carry the upstream catalogue's cross-field extras: paper-search APIs, poster and slide templates, image generation, market research. The shared pipeline already does those jobs (`literature-research`, `paper-reader`, `latex-posters`, `scientific-slides`, `scientific-visualization`), so they are not duplicated here. The full list of what was left out and why is in `CREDITS.md`.
 
-## Licence
+## Licence and credits
 
-MIT for the pipeline and for everything written for this repository (`LICENSE`, Copyright 2026 Adel Abbas). The vendored skills keep their own licences: MIT for the 28 field skills from `K-Dense-AI/scientific-agent-skills`, and MIT or Apache-2.0 for the lifecycle skills, each recorded in `CREDITS.md` and `upstream.lock`, with `ORIGIN.md` and `LICENSE-UPSTREAM` in every vendored folder. Nothing vendored has been modified.
+MIT for the 21 skills written for the pipeline and for everything written for this repository (`LICENSE`, Copyright 2026 Adel Abbas). The vendored skills keep their own licences, MIT for all 28 field skills here and MIT or Apache-2.0 across the lifecycle layer; each one is recorded with its upstream commit in `CREDITS.md` and `upstream.lock`, and every vendored folder carries `ORIGIN.md` and `LICENSE-UPSTREAM`. Nothing vendored has been modified.
 
 Changes to this repository are listed in `CHANGELOG.md`.
