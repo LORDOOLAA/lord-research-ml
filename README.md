@@ -4,7 +4,7 @@ The full research lifecycle plus the machine-learning, AI and data-science skill
 
 For a project whose experiment is a model or a dataset: an ML paper, a benchmark, a forecasting study, a data-heavy thesis, a replication of someone else's result.
 
-This repository is self-contained: 28 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `d67fd6b` (d67fd6b866dce621627515ed32f5d143d8ca2208).
+This repository is self-contained: 28 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 
