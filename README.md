@@ -4,7 +4,7 @@ Twenty-eight agent skills for a modelling or data-heavy paper, on top of the sha
 
 It is for a project whose experiment is a model or a dataset: an ML paper, a benchmark, a forecasting study, a data-heavy thesis, a replication of someone else's result. The field layer here is the second deepest of the eleven, so the useful question is which skills the project uses, not how many exist.
 
-The twenty-eight field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `c48a990` (c48a990a1b918835e809a68a562548cd81e841ae).
+The twenty-eight field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `6e1e0f2` (6e1e0f2).
 
 ## Start
 
